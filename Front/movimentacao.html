@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movimentação de Estoque</title>
+    <link rel="stylesheet" href="styles/estilo.css">
+</head>
+
+<body>
+    <main>
+        <header>
+            <h1>Gestão de Estoque</h1>
+            <p>Registre entradas e saídas dos produtos.</p>
+            <nav class="menu">
+                <a href="index.html">Criar produto</a>
+                <!-- <a class="active" href="movimentacao.html">Movimentação</a> -->
+            </nav>
+        </header>
+
+        <section>
+            <div>
+                <span>Movimentação</span>
+                <h2>Gerenciar movimentação</h2>
+            </div>
+            <div class="fields">
+                <label class="field">
+                    <span>ID:</span>
+                    <input type="number" id="movimentacaoId" placeholder="Ex: 4" min="1" autocomplete="off">
+                </label>
+                <label class="field">
+                    <span>Produto:</span>
+                    <select id="movimentacaoProduto">
+                        <option value="">Selecione um produto</option>
+                    </select>
+                </label>
+                <label class="field">
+                    <span>Tipo de movimentação:</span>
+                    <select id="tipoMovimentacao">
+                        <option value="entrada">Entrada</option>
+                        <option value="saida">Saída</option>
+                    </select>
+                </label>
+                <label class="field">
+                    <span>Quantidade:</span>
+                    <input type="number" id="quantidade" placeholder="Quantidade" min="1" step="1" autocomplete="off">
+                </label>
+                <label class="field">
+                    <span>Responsável:</span>
+                    <input type="text" id="responsavel" placeholder="Nome do responsável" autocomplete="off">
+                </label>
+            </div>
+            <div class="action">
+                <button class="primary" type="button" onclick="criarMovimentacao()">Criar movimentação</button>
+                <button class="secundary" type="button" onclick="alterarMovimentacao()">Alterar</button>
+                <button class="danger" type="button" onclick="deletarMovimentacao()">Deletar</button>
+            </div>
+            <p class="feedback" id="resultadoMovimentacao" role="status" aria-live="polite"></p>
+        </section>
+
+        <section>
+            <span>Saldo calculado</span>
+            <h2>Estoque dos produtos</h2>
+            <ul id="listaEstoque"></ul>
+        </section>
+
+        <section>
+            <span>Histórico</span>
+            <h2>Todas as movimentações</h2>
+            <ul id="listaMovimentacoes"></ul>
+        </section>
+    </main>
+
+    <script src="scripts/movimentacao.js"></script>
+</body>
+
+</html>
