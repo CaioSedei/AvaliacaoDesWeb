@@ -1,93 +1,104 @@
-/* Remove espaçamentos padrão do navegador */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* Define estilo geral da página */
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background-color: #f4f6f8;
-    color: #333;
+    background-color: #eef5ef;
+    color: #1f3324;
     padding: 30px;
 }
 
-/* Área principal */
 main {
     max-width: 800px;
     margin: auto;
 }
 
-/* Cabeçalho */
 header {
     text-align: center;
     margin-bottom: 30px;
 }
 
 header h1 {
-    color: #0066cc;
+    color: #2f7d32;
     margin-bottom: 10px;
 }
 
 header p {
-    color: #666;
+    color: #55705b;
 }
 
-/* Cartões das seções */
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.menu a {
+    background-color: #66a96a;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu a:hover,
+.menu a.active {
+    background-color: #388e3c;
+}
+
 section {
     background-color: white;
     padding: 20px;
     margin-bottom: 20px;
     border-radius: 10px;
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 2px 5px rgba(47, 125, 50, 0.12);
 }
 
-/* Títulos das seções */
 section h2 {
-    margin-top: 5px;
-    margin-bottom: 20px;
+    margin: 5px 0 20px;
 }
 
 section span {
-    color: #666;
+    color: #55705b;
     font-size: 14px;
 }
 
-/* Organização dos campos */
 .fields {
     display: flex;
     flex-direction: column;
     gap: 15px;
 }
 
-/* Cada campo individual */
 .field {
     display: flex;
     flex-direction: column;
 }
 
-/* Texto do label */
 .field span {
     margin-bottom: 5px;
     font-weight: bold;
 }
 
-/* Inputs */
-.field input {
+.field input,
+.field select {
     padding: 10px;
-    border: 1px solid #ccc;
+    border: 1px solid #bdcdbf;
     border-radius: 6px;
     font-size: 16px;
 }
 
-/* Efeito ao clicar no input */
-.field input:focus {
+.field input:focus,
+.field select:focus {
     outline: none;
-    border-color: #0066cc;
+    border-color: #4c9a50;
+    box-shadow: 0 0 0 2px rgba(76, 154, 80, 0.12);
 }
 
-/* Área dos botões */
 .action {
     display: flex;
     flex-wrap: wrap;
@@ -95,7 +106,6 @@ section span {
     margin-top: 20px;
 }
 
-/* Estilo geral dos botões */
 button {
     padding: 10px 15px;
     border: none;
@@ -105,40 +115,41 @@ button {
     font-weight: bold;
 }
 
-/* Botão principal */
-.primary {
-    background-color: #28a745;
-}
-
-/* Botões secundários */
-.secundary {
-    background-color: #007bff;
-}
-
-/* Botão de exclusão */
-.danger {
-    background-color: #dc3545;
-}
-
-/* Efeito ao passar o mouse */
 button:hover {
     opacity: 0.9;
 }
 
-/* Feedback das operações */
+.primary {
+    background-color: #388e3c;
+}
+
+.secundary {
+    background-color: #66a96a;
+}
+
+.danger {
+    background-color: #dc3545;
+}
+
 .feedback {
     margin-top: 15px;
     font-weight: bold;
 }
 
-/* Lista de usuários */
-#listaUsuarios {
+.feedback.erro {
+    color: #b42318;
+}
+
+#listaProdutos,
+#listaEstoque,
+#listaMovimentacoes {
     margin-top: 15px;
     list-style: none;
 }
 
-/* Cada item da lista */
-#listaUsuarios li {
+#listaProdutos li,
+#listaEstoque li,
+#listaMovimentacoes li {
     padding: 10px;
-    border-bottom: 1px solid #ddd;
+    border-bottom: 1px solid #dce8de;
 }
